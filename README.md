@@ -11,13 +11,15 @@ It was designed for Alex, a college student who wants an easy way to find books 
 ⚙️ Error Handling — displays friendly messages for no results or network issues.
 🌐 No API Key Needed — fully public data source.
 
-| Category             | Technology                            |
-| -------------------- | ------------------------------------- |
-| **Framework**        | React (via Vite)                      |
-| **Styling**          | Tailwind CSS                          |
-| **Data Source**      | Open Library API                      |
-| **State Management** | React Hooks (`useState`, `useEffect`) |
-| **Build Tool**       | Vite                                  |
+| Category      | Technology              |
+| ------------- | ----------------------- |
+| Frontend      | HTML5                   |
+| Styling       | CSS3                    |
+| Programming   | JavaScript (ES6)        |
+| API           | Open Library Search API |
+| Data Handling | Fetch API               |
+| Tools         | VS Code / Browser       |
+
 
 🧑‍🎓 Author
 
