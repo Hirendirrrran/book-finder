@@ -23,6 +23,7 @@ It was designed for Alex, a college student who wants an easy way to find books 
 
 🧑‍🎓 Author
 
-Developed by: Hirendirran P
+Developed by: 
+Hirendirran P
 Role: Software Engineer 
 GitHub: https://github.com/Hirendirrrran/
